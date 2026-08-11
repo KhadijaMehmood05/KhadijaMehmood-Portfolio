@@ -21,6 +21,10 @@ A modern, responsive personal portfolio built with React and React Router to sho
 * Responsive design for desktop, tablet, and mobile
 * Clean and modern burgundy, cream, and neutral visual theme
 
+## 🔄 Shared Navbar & Footer
+
+I kept the Navbar and Footer consistent by creating them as reusable React components instead of writing them separately on each page. I then created a shared `Layout` component that includes the Navbar, Footer, and React Router's `Outlet` for displaying each page. This allows all pages to use the same navigation and footer automatically without duplicating code. Any future changes to the Navbar or Footer can be made in one component and will be reflected across the entire website.
+
 ## 📄 Pages
 
 ### Home
