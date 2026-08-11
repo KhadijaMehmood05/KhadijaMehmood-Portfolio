@@ -1,16 +1,116 @@
-# React + Vite
+# KhadijaMehmood-Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive personal portfolio built with React and React Router to showcase my development work, technical skills, and projects across web development, Java, C++, and AI-integrated applications.
 
-Currently, two official plugins are available:
+## 🌐 Live Portfolio
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View Live Portfolio](https://khadija-mehmood-portfolio.vercel.app/)
 
-## React Compiler
+## 📂 GitHub Repository
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+[View Source Code](https://github.com/KhadijaMehmood05/KhadijaMehmood-Portfolio)
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Multi-page portfolio using React Router
+* Home, Projects, About, and Contact pages
+* Shared responsive Navbar and Footer
+* Dynamic project cards rendered from a JavaScript data array
+* GitHub and live-demo links for projects
+* Contact form with client-side validation
+* Responsive design for desktop, tablet, and mobile
+* Clean and modern burgundy, cream, and neutral visual theme
+
+## 📄 Pages
+
+### Home
+
+Introduces me as a Computer Science student and developer, with a focus on building practical digital experiences.
+
+### Projects
+
+Showcases projects developed using web technologies, Java, C++, and AI-related technologies.
+
+### About
+
+Includes my background, development interests, and technical skills.
+
+### Contact
+
+Provides a contact form with client-side validation for names, email addresses, and messages.
+
+## 🛠️ Technologies
+
+* React
+* React Router
+* JavaScript
+* HTML5
+* CSS3
+* Vite
+* Java
+* C++
+* Git & GitHub
+* APIs
+* Object-Oriented Programming
+* AI Integration
+* Databases
+* UML Diagrams
+
+## 🚀 Featured Projects
+
+* **Second Brain AI** — AI-powered application for working with documents and asking questions about their content.
+* **Expense Tracker** — React-based application for managing income and expenses.
+* **Library Book Manager** — Java-based library management application.
+* **Number Guessing Game** — Java console-based game.
+* **Weather Dashboard** — Web application using weather API data.
+* **To-Do List** — Interactive web-based task management application.
+* **Online Voting System** — C++ project.
+* **Rental System** — Java project.
+
+## 💻 Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/KhadijaMehmood05/KhadijaMehmood-Portfolio.git
+```
+
+Open the project folder:
+
+```bash
+cd KhadijaMehmood-Portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+## 📱 Responsive Design
+
+The portfolio is designed to provide a consistent experience across desktop, tablet, and mobile screen sizes using responsive CSS and media queries.
+
+## 👩‍💻 About Me
+
+I'm Khadija, a Computer Science student and developer passionate about building modern websites, practical applications, and creative software solutions. I work with web technologies, Java, and C++, and incorporate AI into my projects to create smarter and more useful solutions.
+
+## 📫 Contact
+
+**Email:** [khadijamehmood05@gmail.com](mailto:khadijamehmood05@gmail.com)
+
+**GitHub:** [KhadijaMehmood05](https://github.com/KhadijaMehmood05)
+
+**LinkedIn:** [Khadija Mehmood](https://www.linkedin.com/in/khadija-mehmood-461a65373)
+
+---
+
+© 2026 Khadija Mehmood. All rights reserved.
