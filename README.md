@@ -61,7 +61,7 @@ Provides a contact form with client-side validation for names, email addresses, 
 * **Second Brain AI** — AI-powered application for working with documents and asking questions about their content.
 * **Expense Tracker** — React-based application for managing income and expenses.
 * **Library Book Manager** — Java-based library management application.
-* **Number Guessing Game** — Java console-based game.
+* **Number Guessing Game** — Java GUI-based game.
 * **Weather Dashboard** — Web application using weather API data.
 * **To-Do List** — Interactive web-based task management application.
 * **Online Voting System** — C++ project.
